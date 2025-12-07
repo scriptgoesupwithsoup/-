@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GAMEZONE</title>
+    <link rel="stylesheet" href="styles/reset.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Название Сайта</h1>
+      <nav>
+        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Главная</a>
+        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Новости</a>
+        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">О нас</a>
+        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Контакты</a>
+      </nav>
+    </header>
+    <div class="container">
+      <div class="banner">
+        <h2>Большой Рекламный Баннер</h2>
+        <p>Здесь может быть ваша реклама или важная информация.</p>
+        <a
+          href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+          class="banner-button"
+          >Подробнее</a
+        >
+      </div>
+      <div class="content-wrapper">
+        <section class="news-section">
+          <h3>Последние новости</h3>
+          <article class="news">
+            <h4>“Galaxy Warfare Online” получила зимнее событие</h4>
+            <p>
+              В игру добавлен новый сезонный режим, тематические задания и
+              эксклюзивные скины...
+            </p>
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+              >Читать далее</a
+            >
+          </article>
+          <article class="news">
+            <h4>Показан трейлер хоррор-игры “Deep Silence”</h4>
+            <p>
+              Создатели раскрыли первые фрагменты геймплея. Игра делает упор...
+            </p>
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+              >Читать далее</a
+            >
+          </article>
+          <article class="news">
+            <h4>Стартовало открытое бета-тестирование шутера “Iron Pulse”</h4>
+            <p>
+              Игрокам доступны три карты и два игровых режима. Разработчики
+              собирают...
+            </p>
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+              >Читать далее</a
+            >
+          </article>
+        </section>
+        <div class="rating-card">
+          <span class="rank">1</span>
+          <img src="img/avatar.png" alt="User" />
+          <div class="user-info">
+            <h3>Имя Пользователя</h3>
+            <p>Рейтинг: 1000</p>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Имя</th>
+                <th>Рейтинг</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>User A</td>
+                <td>1000</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>User B</td>
+                <td>950</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="trainer-grid-container">
+            <div class="trainer-card">
+              <img
+                src="img/avatar.png"
+                alt="Фото тренера 1"
+                class="trainer-photo"
+              />
+              <div class="trainer-info">
+                <h3>Имя Тренера 1</h3>
+                <p><strong>Специализация:</strong> Силовые тренировки</p>
+                <p>
+                  Опыт работы более 5 лет. Помогу достичь ваших фитнес-целей.
+                </p>
+              </div>
+            </div>
+            <div class="trainer-card">
+              <img
+                src="img/avatar.png"
+                alt="Фото тренера 2"
+                class="trainer-photo"
+              />
+              <div class="trainer-info">
+                <h3>Имя Тренера 2</h3>
+                <p><strong>Специализация:</strong> Йога и растяжка</p>
+                <p>
+                  Сертифицированный инструктор по йоге. Индивидуальный подход.
+                </p>
+              </div>
+            </div>
+            <div class="trainer-card">
+              <img src="img/avatar.png" alt="avatar" class="trainer-photo" />
+              <div class="trainer-info">
+                <h3>Имя Тренера 3</h3>
+                <p><strong>Специализация:</strong> Кардио и выносливость</p>
+                <p>
+                  Мастер спорта по легкой атлетике. Разработка программ питания.
+                </p>
+              </div>
+              <div class="contact-form">
+                <h3>Связаться с нами</h3>
+                <form action="submit_contact.php" method="POST">
+                  <label for="name">Имя:</label>
+                  <input type="text" id="name" name="user_name" required />
+
+                  <label for="email">Email:</label>
+                  <input type="email" id="email" name="user_email" required />
+
+                  <label for="message">Сообщение:</label>
+                  <textarea
+                    id="message"
+                    name="user_message"
+                    rows="4"
+                    required
+                  ></textarea>
+
+                  <button type="submit">Отправить</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
